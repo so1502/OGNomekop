@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/StartScreen.unity
+    guid: 95da55fe8941dd845810e4a456dbd305
+  - enabled: 1
+    path: Assets/Scenes/ARSceneTest.unity
+    guid: ecd149a8706f63946a5fe2f7c8e4878d
+  - enabled: 1
+    path: Assets/Scenes/O_Scenes/MainScene.unity
+    guid: 7c9235f52b047f34da5026e58f6a0fb6
+  m_configObjects:
+    UnityEditor.XR.ARCore.ARCoreSettings: {fileID: 11400000, guid: 824d9b8e4c70cb146bf4935fe62a031a, type: 2}
+    UnityEditor.XR.ARKit.ARKitSettings: {fileID: 11400000, guid: bdb18e87aa06e12488b2ae6630a0ed3d, type: 2}
+    com.unity.adaptiveperformance.google.android.provider_settings: {fileID: 11400000, guid: d1b1b9755ad0c2e4b96903141188eb50, type: 2}
+    com.unity.adaptiveperformance.loader_settings: {fileID: 11400000, guid: cd8f09e3618f8f64a8d90006d123cfdc, type: 2}
+    com.unity.adaptiveperformance.samsung.android.provider_settings: {fileID: 11400000, guid: f9e108279e6a3004db5e87a9ad7507d7, type: 2}
+    com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: 821211f662b5cfd4a9d06f4573388c1d, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 4bbad716bafa9764cb1686ab09fb6df7, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: e555946bbb7c30e408e1861c7cabc068, type: 2}
+  m_UseUCBPForAssetBundles: 0
