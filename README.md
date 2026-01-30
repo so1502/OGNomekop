@@ -22,21 +22,29 @@ Enemies invade your physical space, and you must defend yourself by tapping to s
 *   **👻 Dynamic Enemy Spawning**:
     *   Enemies spawn on valid surfaces around you.
     *   **Smart Fallback System**: If plane tracking is lost or imperfect, the game uses fallback logic to ensure enemies still spawn and the fun never stops.
-    *   **Scaling Difficulty**: As you defeat more enemies, the game gets harder (increased projectile speed, faster shooting intervals).
+    *   **Scaling Difficulty & Levels**: The game features a 3-stage progression system:
+        *   **Level 1**: 1 Enemy at a time.
+        *   **Level 2**: 2 Simultaneous enemies.
+        *   **Level 3**: 3 Simultaneous enemies (Maximum chaos!).
+    *   As you progress, enemies also shoot faster and projectiles move quicker.
 
-*   **🌿 Virtual World Generation**:
+*   **� Custom Character Animations**:
+    *   All enemy characters feature **custom-made animations** for idle states, movement, and attacks, bringing a unique and handcrafted feel to the AR experience.
+
+*   **�🌿 Virtual World Generation**:
     *   Procedurally places trees, bushes, and rocks on your floor to create a "forest in your living room" vibe.
-    *   Objects are anchored to the real world using `ARAnchor` for stability.
 
 *   **❤️ The "MCI Logo" Mechanic (Life Bonus)**:
-    *   **Need a heal?** Find the **MCI Logo** (or the designated "heart" target image) in the real world!
+    *   **Need a heal?** Find the **MCI Logo** in the real world!
     *   Scanning the logo with your camera instantly **heals 1 HP**.
     *   *Includes a cooldown system to prevent infinite healingspam.*
 
 *   **💥 Combat System**:
     *   **Tap-to-Shoot**: Simple, intuitive controls. Tap on enemies to damage them.
     *   **Damage Feedback**: Visual flashes and UI updates for hits and damage taken.
-    *   **Health System**: You start with 3 Lives. Watch out for enemy projectiles!
+    *   **Health System**:
+        *   **Player**: You start with **3 Lives**.
+        *   **Enemies**: Each enemy requires **5 Hits** to defeat. Strategy and speed are key!
 
 ## 🛠️ Technical Details
 
@@ -49,25 +57,33 @@ This project utilizes advanced AR Foundation features:
     *   `HeartBonusManager.cs`: Handles image tracking events for the healing mechanic.
     *   `TapToDamage.cs`: Implements the raycast-based shooting mechanic.
 
-## 📦 Installation & Setup
-
-1.  **Clone the Repo**:
-    ```bash
-    git clone https://github.com/YOUR_USERNAME/Og-Nomekop.git
-    ```
-2.  **Open in Unity**:
-    *   Use Unity Hub to add the project.
-    *   Recommended Version: Unity 2022.3 LTS (or matching the project version).
-3.  **Build to Device**:
-    *   **Android**: Ensure "ARCore" logic is enabled in XR Plug-in Management.
-    *   **iOS**: Ensure "ARKit" is enabled.
-    *   Build and Run!
 
 ## 📸 Media
 
-*(Video of gameplay to be added here)*
+### Gameplay Demo
+[🎥 **Click here to watch the Gameplay Video**](Assets/Pictures/wideo_po_cieciu.mp4)
 
-*(Picture of MCI Logo/Bonuses to be added here)*
+### Target Image (MCI Logo)
+![MCI Logo Bonus](Assets/Pictures/228263791-e0c05b42-66fb-48cf-a795-328257553a3c.png)
+**Scan this image during the game to receive an additional life!**
+
+
+## 🤝 Version Control & Collaboration
+
+During development, we actively used **Unity Version Control (Plastic SCM)** for collaboration. 
+
+**Why this GitHub Repo?**
+The free version of Unity Version Control is limited to **3 participants**, which prevented us from adding our professor to the original repository. Consequently, we migrated the final project to GitHub for submission and review purposes.
+
+Below is documentation of our collaborative history (Branches & Changesets) from the original repository:
+
+### Development Branches
+![Branch History](Assets/Pictures/branches.jpg)
+*Overview of the branching structure used during development.*
+
+### Commit History (Changesets)
+![Changeset History](Assets/Pictures/brancheschangesets.jpg)
+*Detailed log of changesets and user contributions.*
 
 ---
-*Created by [Your Name] for the AR Course at MCI.*
+*Created by Raphael Rieder, Onur Soysal, Katarzyna Stefanowicz for the AR Course at MCI.*
